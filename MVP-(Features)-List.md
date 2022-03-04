@@ -10,7 +10,11 @@ Nightmarebnb is an online travel app that provides a platform for users to view 
 * Spots can be saved to logged in users' favorites list.
 * Users can leave reviews for spots once they're logged in.
 
-3. Reviews
+3. Favorites
+* A collection list of favorite spots that logged in users can store spots that they like/wish to travel to in the future.
+* Only accessible to users who have an account and are logged in.
+
+4. Reviews
 * Users can leave a review for a spot while logged in.
 * Users can update or delete their own reviews.
 * Users can view all of their reviews in their profile. 
